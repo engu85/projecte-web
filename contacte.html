@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacte | Pixel Forge Studio</title>
+  <meta name="description" content="Contacta amb Pixel Forge Studio per explicar-nos el teu projecte de videojoc.">
+  <meta name="author" content="Pixel Forge Studio">
+  <link rel="stylesheet" href="css/estils.css">
+</head>
+<body>
+  <header>
+    <div class="capcalera">
+      <a href="index.html"><img src="img/logo.svg" alt="Pixel Forge Studio - Inici" width="160" height="48"></a>
+      <nav aria-label="Navegació principal">
+        <ul>
+          <li><a href="index.html">Inici</a></li>
+          <li><a href="serveis.html">Serveis</a></li>
+          <li><a href="sobre-nosaltres.html">Sobre nosaltres</a></li>
+          <li><a href="contacte.html" aria-current="page">Contacte</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Contacte</h1>
+    <p>Omple el formulari i ens posarem en contacte amb tu. Els camps marcats amb * són obligatoris.</p>
+
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Formulari de contacte</legend>
+
+        <label for="nom">Nom *</label>
+        <input type="text" id="nom" name="nom" required>
+
+        <label for="correu">Correu electrònic *</label>
+        <input type="email" id="correu" name="correu" required>
+
+        <label for="motiu">Motiu de la consulta</label>
+        <select id="motiu" name="motiu">
+          <option value="disseny">Disseny de jocs</option>
+          <option value="programacio">Programació</option>
+          <option value="art">Art i animació</option>
+          <option value="altres">Altres</option>
+        </select>
+
+        <label for="missatge">Missatge *</label>
+        <textarea id="missatge" name="missatge" rows="5" required></textarea>
+
+        <p class="consentiment">
+          <input type="checkbox" id="consentiment" name="consentiment" required>
+          <label for="consentiment">He llegit i accepto la <a href="privacitat.html">política de privacitat</a>. *</label>
+        </p>
+
+        <button type="submit">Enviar</button>
+      </fieldset>
+    </form>
+  </main>
+
+  <footer>
+    <div class="peu">
+      <section>
+        <h2>Contacte</h2>
+        <address>
+          Pixel Forge Studio<br>
+          Carrer Major, 12, 43001 Tarragona<br>
+          Telèfon: <a href="tel:+34977000000">977 00 00 00</a><br>
+          Correu: <a href="mailto:info@pixelforge.example">info@pixelforge.example</a>
+        </address>
+      </section>
+      <section>
+        <h2>Informació legal</h2>
+        <ul>
+          <li><a href="privacitat.html">Política de privacitat</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Enllaços d'interès</h2>
+        <ul>
+          <li><a href="https://ca.wikipedia.org/wiki/Videojoc" target="_blank" rel="noopener">Els videojocs a la Viquipèdia</a></li>
+          <li><a href="https://pegi.info/" target="_blank" rel="noopener">PEGI: classificació per edats</a></li>
+        </ul>
+      </section>
+    </div>
+    <p>&copy; 2026 Pixel Forge Studio. Empresa fictícia creada amb finalitats educatives.</p>
+  </footer>
+</body>
+</html>
